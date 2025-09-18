@@ -1,0 +1,16 @@
+﻿lane_id,origin_locode,dest_locode,mode,distance_km,base_leadtime_days,origin_city,origin_country,origin_lat,origin_lon,dest_city,dest_country,dest_lat,dest_lon
+L001,SGSIN,NLRTM,SEA,16500,27,Singapore,Singapore,1.264,103.84,Rotterdam,Netherlands,51.95,4.14
+L002,MYPKG,NLRTM,SEA,16900,28,Port Klang,Malaysia,3.003,101.392,Rotterdam,Netherlands,51.95,4.14
+L003,THLCH,DEHAM,SEA,17600,30,Laem Chabang,Thailand,13.09,100.88,Hamburg,Germany,53.54,9.97
+L004,VNCLI,DEHAM,SEA,18400,31,Cat Lai (HCMC),Vietnam,10.77,106.78,Hamburg,Germany,53.54,9.97
+L005,VNHPH,BEANR,SEA,18700,32,Haiphong,Vietnam,20.86,106.68,Antwerp,Belgium,51.27,4.33
+L006,IDTPP,NLRTM,SEA,19900,33,Tanjung Priok (Jakarta),Indonesia,-6.104,106.88,Rotterdam,Netherlands,51.95,4.14
+L007,KRPUS,NLRTM,SEA,19200,30,Busan,"Korea, Republic of",35.102,129.04,Rotterdam,Netherlands,51.95,4.14
+L101,SIN,FRA,AIR,10320,2,Singapore Changi,Singapore,1.364,103.991,Frankfurt,Germany,50.037,8.562
+L102,SGN,AMS,AIR,10230,2,Ho Chi Minh City,Vietnam,10.818,106.652,Amsterdam Schiphol,Netherlands,52.31,4.768
+L103,BKK,CDG,AIR,9500,2,Bangkok Suvarnabhumi,Thailand,13.69,100.75,Paris Charles de Gaulle,France,49.0097,2.5479
+L104,SIN,LAX,AIR,14100,3,Singapore Changi,Singapore,1.364,103.991,Los Angeles,United States,33.9416,-118.4085
+L105,KUL,JFK,AIR,15100,3,Kuala Lumpur,Malaysia,2.747,101.71,New York JFK,United States,40.6413,-73.7781
+L201,NLRTM,DEBER,ROAD,650,2,Rotterdam,Netherlands,51.95,4.14,Berlin,Germany,52.52,13.405
+L202,BEANR,NLAMS,ROAD,160,1,Antwerp,Belgium,51.27,4.33,Amsterdam,Netherlands,52.3676,4.9041
+L203,NLAMS,BEBRU,RAIL,210,1,Amsterdam,Netherlands,52.3676,4.9041,Brussels,Belgium,50.8503,4.3517

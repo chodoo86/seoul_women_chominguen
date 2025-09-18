@@ -1,0 +1,26 @@
+﻿locode,city,country,type,lat,lon
+SGSIN,Singapore,Singapore,PORT,1.264,103.84
+MYPKG,Port Klang,Malaysia,PORT,3.003,101.392
+THLCH,Laem Chabang,Thailand,PORT,13.09,100.88
+VNCLI,Cat Lai (HCMC),Vietnam,PORT,10.77,106.78
+VNHPH,Haiphong,Vietnam,PORT,20.86,106.68
+IDTPP,Tanjung Priok (Jakarta),Indonesia,PORT,-6.104,106.88
+KRPUS,Busan,"Korea, Republic of",PORT,35.102,129.04
+NLRTM,Rotterdam,Netherlands,PORT,51.95,4.14
+DEHAM,Hamburg,Germany,PORT,53.54,9.97
+BEANR,Antwerp,Belgium,PORT,51.27,4.33
+GBFXT,Felixstowe,United Kingdom,PORT,51.96,1.35
+SIN,Singapore Changi,Singapore,AIRPORT,1.364,103.991
+KUL,Kuala Lumpur,Malaysia,AIRPORT,2.747,101.71
+SGN,Ho Chi Minh City,Vietnam,AIRPORT,10.818,106.652
+BKK,Bangkok Suvarnabhumi,Thailand,AIRPORT,13.69,100.75
+FRA,Frankfurt,Germany,AIRPORT,50.037,8.562
+AMS,Amsterdam Schiphol,Netherlands,AIRPORT,52.31,4.768
+CDG,Paris Charles de Gaulle,France,AIRPORT,49.0097,2.5479
+LHR,London Heathrow,United Kingdom,AIRPORT,51.47,-0.4543
+LAX,Los Angeles,United States,AIRPORT,33.9416,-118.4085
+JFK,New York JFK,United States,AIRPORT,40.6413,-73.7781
+ORD,Chicago O'Hare,United States,AIRPORT,41.9742,-87.9073
+DEBER,Berlin,Germany,CITY,52.52,13.405
+NLAMS,Amsterdam,Netherlands,CITY,52.3676,4.9041
+BEBRU,Brussels,Belgium,CITY,50.8503,4.3517

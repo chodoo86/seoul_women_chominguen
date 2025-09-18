@@ -1,0 +1,321 @@
+﻿customer_id,customer_name,hq_country,industry,company_size,sales_owner_id,contract_flag,first_ship_date
+C0001,Globex Logistics 1,"Korea, Republic of",Automotive,SMB,SLS008,0,2024-03-08
+C0002,Innotech Automotive 2,Vietnam,Chemicals,Mid,SLS018,0,2024-01-25
+C0003,Globex Health 3,Netherlands,Electronics,SMB,SLS001,1,2024-07-22
+C0004,Globex Manufacturing 4,Malaysia,Healthcare,SMB,SLS020,0,2024-04-29
+C0005,Acme Health 5,Malaysia,Chemicals,Mid,SLS018,0,2024-01-26
+C0006,Nexon Manufacturing 6,Belgium,Healthcare,SMB,SLS009,0,2024-01-17
+C0007,Acme Chem 7,Thailand,Chemicals,Enterprise,SLS014,1,2024-01-05
+C0008,Helios Retail 8,Thailand,Automotive,SMB,SLS011,1,2024-01-18
+C0009,Globex Logistics 9,Netherlands,Electronics,SMB,SLS012,1,2024-02-05
+C0010,Helios Health 10,"Korea, Republic of",Industrial,SMB,SLS002,1,2024-01-07
+C0011,Omni Health 11,Vietnam,Apparel,Mid,SLS003,1,2024-02-02
+C0012,Pioneer Retail 12,United States,Industrial,SMB,SLS012,1,2024-06-09
+C0013,Trinity Manufacturing 13,Vietnam,Electronics,Mid,SLS008,0,2024-01-25
+C0014,Vertex Logistics 14,Malaysia,Industrial,SMB,SLS004,1,2024-02-26
+C0015,Nexon Retail 15,Belgium,Chemicals,Mid,SLS012,1,2024-02-06
+C0016,Innotech Retail 16,Germany,Automotive,Mid,SLS009,1,2024-02-01
+C0017,Globex Health 17,Thailand,Healthcare,SMB,SLS008,0,2024-06-01
+C0018,Innotech Electronics 18,Netherlands,Retail,Enterprise,SLS018,0,2024-03-25
+C0019,BlueWave Automotive 19,Germany,Industrial,SMB,SLS002,1,2024-01-06
+C0020,BlueWave Chem 20,Singapore,Industrial,Mid,SLS011,1,2024-02-28
+C0021,Nexon Retail 21,Vietnam,Automotive,SMB,SLS019,1,2024-03-02
+C0022,Helios Manufacturing 22,Belgium,Apparel,SMB,SLS015,0,2024-04-23
+C0023,Innotech Retail 23,Thailand,Automotive,SMB,SLS018,0,2024-02-04
+C0024,Pioneer Retail 24,United States,Apparel,SMB,SLS019,1,2024-07-15
+C0025,Nexon Retail 25,Malaysia,Automotive,Mid,SLS017,1,2024-01-08
+C0026,Omni Logistics 26,Singapore,Industrial,Enterprise,SLS004,0,2024-01-19
+C0027,Innotech Automotive 27,Thailand,Industrial,Enterprise,SLS014,0,2024-01-18
+C0028,Trinity Logistics 28,Netherlands,Apparel,Mid,SLS020,0,2024-03-02
+C0029,Omni Health 29,"Korea, Republic of",Healthcare,SMB,SLS001,1,2024-01-20
+C0030,Globex Automotive 30,United Kingdom,Industrial,SMB,SLS009,1,2024-02-23
+C0031,Helios Logistics 31,"Korea, Republic of",Apparel,SMB,SLS006,1,2024-02-04
+C0032,Omni Logistics 32,"Korea, Republic of",Healthcare,Enterprise,SLS006,1,2024-02-03
+C0033,Pioneer Logistics 33,"Korea, Republic of",Industrial,SMB,SLS017,1,2024-01-12
+C0034,Trinity Manufacturing 34,Thailand,Retail,SMB,SLS006,0,2024-01-13
+C0035,Pioneer Chem 35,United Kingdom,Electronics,SMB,SLS020,0,2024-01-27
+C0036,Helios Electronics 36,Singapore,Electronics,Mid,SLS012,1,2024-01-31
+C0037,Vertex Manufacturing 37,Singapore,Automotive,SMB,SLS019,0,2024-01-12
+C0038,Globex Logistics 38,Belgium,Industrial,Mid,SLS003,0,2024-06-21
+C0039,Pioneer Chem 39,Thailand,Automotive,Mid,SLS016,1,2024-02-11
+C0040,Pioneer Manufacturing 40,"Korea, Republic of",Healthcare,SMB,SLS020,1,2024-01-25
+C0041,Nexon Manufacturing 41,United Kingdom,Industrial,Enterprise,SLS007,0,2024-01-13
+C0042,Vertex Electronics 42,Germany,Apparel,SMB,SLS017,1,2024-05-05
+C0043,Omni Logistics 43,Malaysia,Automotive,SMB,SLS003,1,2024-06-10
+C0044,Helios Logistics 44,United States,Healthcare,Mid,SLS008,0,2024-02-28
+C0045,Trinity Manufacturing 45,Singapore,Electronics,Enterprise,SLS002,1,2024-01-19
+C0046,BlueWave Logistics 46,Singapore,Industrial,SMB,SLS011,0,2024-01-13
+C0047,Globex Health 47,Malaysia,Retail,Mid,SLS016,0,2024-05-05
+C0048,BlueWave Health 48,Thailand,Chemicals,Mid,SLS019,1,2024-01-30
+C0049,Trinity Electronics 49,Malaysia,Industrial,Mid,SLS016,1,2024-01-26
+C0050,Nexon Manufacturing 50,Vietnam,Electronics,SMB,SLS014,1,2024-01-25
+C0051,Helios Electronics 51,Netherlands,Apparel,SMB,SLS002,0,2024-01-06
+C0052,Globex Logistics 52,Netherlands,Chemicals,SMB,SLS011,1,2024-01-31
+C0053,Globex Manufacturing 53,Malaysia,Automotive,Enterprise,SLS018,1,2024-01-13
+C0054,Omni Manufacturing 54,Netherlands,Automotive,SMB,SLS009,0,2024-05-14
+C0055,Omni Manufacturing 55,Vietnam,Apparel,SMB,SLS018,1,2024-01-06
+C0056,Globex Logistics 56,United Kingdom,Industrial,SMB,SLS001,1,2024-04-12
+C0057,Globex Chem 57,Malaysia,Automotive,Enterprise,SLS014,0,2024-02-07
+C0058,Omni Electronics 58,Malaysia,Industrial,Mid,SLS013,0,2024-03-14
+C0059,Acme Manufacturing 59,Netherlands,Electronics,Enterprise,SLS013,1,2024-01-26
+C0060,Vertex Chem 60,Belgium,Retail,Enterprise,SLS014,1,2024-03-25
+C0061,Pioneer Automotive 61,Belgium,Automotive,Enterprise,SLS007,0,2024-01-18
+C0062,Vertex Manufacturing 62,Singapore,Healthcare,SMB,SLS018,1,2024-02-02
+C0063,Acme Automotive 63,Germany,Electronics,SMB,SLS002,1,2024-02-25
+C0064,Trinity Electronics 64,United Kingdom,Industrial,Enterprise,SLS017,0,2024-03-03
+C0065,Innotech Logistics 65,United Kingdom,Electronics,SMB,SLS006,1,2024-02-01
+C0066,Globex Health 66,Vietnam,Chemicals,SMB,SLS008,1,2024-03-06
+C0067,Nexon Logistics 67,United States,Automotive,SMB,SLS019,1,2024-02-01
+C0068,Trinity Logistics 68,United States,Electronics,Enterprise,SLS014,1,2024-02-28
+C0069,Trinity Health 69,United Kingdom,Retail,Mid,SLS009,0,2024-01-19
+C0070,BlueWave Automotive 70,Germany,Automotive,SMB,SLS009,0,2024-01-07
+C0071,Nexon Manufacturing 71,"Korea, Republic of",Apparel,Enterprise,SLS011,1,2024-02-13
+C0072,Globex Logistics 72,Belgium,Healthcare,Mid,SLS019,1,2024-01-16
+C0073,Globex Logistics 73,United Kingdom,Automotive,SMB,SLS017,1,2024-01-26
+C0074,Vertex Manufacturing 74,Germany,Electronics,Mid,SLS008,1,2024-01-20
+C0075,Helios Retail 75,Thailand,Apparel,SMB,SLS018,1,2024-03-15
+C0076,Vertex Health 76,United Kingdom,Electronics,Enterprise,SLS018,1,2024-02-11
+C0077,Vertex Automotive 77,Vietnam,Automotive,SMB,SLS009,1,2024-04-12
+C0078,Globex Logistics 78,United Kingdom,Automotive,Enterprise,SLS009,1,2024-01-22
+C0079,Vertex Health 79,Malaysia,Chemicals,Mid,SLS011,0,2024-01-10
+C0080,BlueWave Automotive 80,"Korea, Republic of",Healthcare,SMB,SLS016,0,2024-07-01
+C0081,Vertex Chem 81,Singapore,Electronics,SMB,SLS014,0,2024-02-10
+C0082,Vertex Logistics 82,Singapore,Retail,Mid,SLS005,1,2024-01-08
+C0083,Vertex Manufacturing 83,Belgium,Healthcare,SMB,SLS014,0,2024-04-30
+C0084,Pioneer Logistics 84,Vietnam,Electronics,SMB,SLS005,1,2024-02-15
+C0085,Pioneer Logistics 85,Germany,Healthcare,SMB,SLS018,0,2024-01-09
+C0086,Innotech Electronics 86,Thailand,Electronics,Mid,SLS010,1,2024-02-26
+C0087,Helios Chem 87,Singapore,Retail,Mid,SLS007,1,2024-01-24
+C0088,BlueWave Automotive 88,Vietnam,Retail,Mid,SLS018,1,2024-03-14
+C0089,Nexon Health 89,Thailand,Automotive,Mid,SLS006,1,2024-02-22
+C0090,Innotech Electronics 90,Singapore,Automotive,Enterprise,SLS011,1,2024-02-07
+C0091,Nexon Chem 91,Malaysia,Retail,SMB,SLS006,1,2024-01-05
+C0092,Globex Electronics 92,Singapore,Industrial,Enterprise,SLS016,0,2024-07-02
+C0093,BlueWave Manufacturing 93,Belgium,Retail,SMB,SLS010,0,2024-05-18
+C0094,BlueWave Manufacturing 94,Singapore,Chemicals,Enterprise,SLS007,0,2024-01-10
+C0095,Nexon Retail 95,"Korea, Republic of",Industrial,Mid,SLS003,1,2024-01-07
+C0096,Vertex Retail 96,United Kingdom,Apparel,SMB,SLS018,0,2024-01-16
+C0097,Helios Logistics 97,Vietnam,Retail,Enterprise,SLS006,0,2024-01-10
+C0098,Trinity Retail 98,Singapore,Electronics,SMB,SLS020,1,2024-02-22
+C0099,Nexon Retail 99,Germany,Apparel,Mid,SLS020,0,2024-02-18
+C0100,Pioneer Logistics 100,Netherlands,Healthcare,Enterprise,SLS007,0,2024-02-04
+C0101,Vertex Logistics 101,Netherlands,Electronics,Mid,SLS017,1,2024-03-06
+C0102,Pioneer Automotive 102,Malaysia,Retail,SMB,SLS014,0,2024-01-11
+C0103,Globex Automotive 103,Germany,Healthcare,Mid,SLS011,1,2024-02-01
+C0104,Globex Automotive 104,"Korea, Republic of",Healthcare,SMB,SLS010,0,2024-06-06
+C0105,Nexon Retail 105,Netherlands,Chemicals,SMB,SLS010,1,2024-02-08
+C0106,Pioneer Manufacturing 106,Malaysia,Apparel,Mid,SLS013,0,2024-03-22
+C0107,Innotech Health 107,United States,Retail,Mid,SLS013,1,2024-02-01
+C0108,Pioneer Chem 108,Singapore,Retail,Mid,SLS010,1,2024-02-18
+C0109,BlueWave Electronics 109,United States,Healthcare,SMB,SLS011,0,2024-05-16
+C0110,Omni Electronics 110,Belgium,Chemicals,Mid,SLS007,0,2024-01-13
+C0111,Pioneer Electronics 111,Thailand,Chemicals,Mid,SLS003,0,2024-02-05
+C0112,Vertex Health 112,United States,Retail,SMB,SLS003,1,2024-01-28
+C0113,BlueWave Automotive 113,"Korea, Republic of",Automotive,SMB,SLS007,1,2024-02-25
+C0114,Innotech Logistics 114,Singapore,Automotive,Enterprise,SLS016,1,2024-02-13
+C0115,Trinity Chem 115,Vietnam,Apparel,Enterprise,SLS014,0,2024-01-14
+C0116,Trinity Manufacturing 116,Netherlands,Apparel,Mid,SLS013,1,2024-01-08
+C0117,BlueWave Manufacturing 117,Singapore,Industrial,Mid,SLS004,1,2024-02-07
+C0118,Nexon Manufacturing 118,Thailand,Industrial,SMB,SLS017,0,2024-01-18
+C0119,Omni Logistics 119,United Kingdom,Automotive,SMB,SLS004,1,2024-03-17
+C0120,Omni Manufacturing 120,Belgium,Chemicals,Mid,SLS017,1,2024-02-26
+C0121,Pioneer Health 121,Germany,Industrial,Enterprise,SLS015,0,2024-02-24
+C0122,Trinity Chem 122,United Kingdom,Apparel,Enterprise,SLS018,1,2024-01-30
+C0123,Omni Manufacturing 123,Belgium,Apparel,SMB,SLS009,0,2024-02-10
+C0124,BlueWave Chem 124,"Korea, Republic of",Industrial,SMB,SLS017,0,2024-02-22
+C0125,Omni Automotive 125,Malaysia,Retail,Enterprise,SLS015,0,2024-03-30
+C0126,Globex Automotive 126,"Korea, Republic of",Automotive,SMB,SLS009,1,2024-02-10
+C0127,Helios Retail 127,United Kingdom,Electronics,Enterprise,SLS005,1,2024-04-12
+C0128,Innotech Manufacturing 128,Netherlands,Chemicals,SMB,SLS005,0,2024-04-12
+C0129,BlueWave Logistics 129,Netherlands,Apparel,Enterprise,SLS011,0,2024-02-08
+C0130,Pioneer Electronics 130,Netherlands,Electronics,Mid,SLS007,1,2024-02-10
+C0131,Nexon Electronics 131,United States,Chemicals,Mid,SLS001,0,2024-03-08
+C0132,Trinity Electronics 132,Belgium,Electronics,SMB,SLS012,1,2024-01-23
+C0133,Vertex Chem 133,Netherlands,Industrial,Enterprise,SLS014,0,2024-04-14
+C0134,Pioneer Automotive 134,United Kingdom,Industrial,Mid,SLS020,0,2024-01-15
+C0135,BlueWave Electronics 135,Malaysia,Retail,SMB,SLS014,1,2024-03-09
+C0136,Omni Logistics 136,Netherlands,Retail,Enterprise,SLS013,0,2024-02-26
+C0137,Innotech Chem 137,Belgium,Automotive,Enterprise,SLS020,0,2024-04-05
+C0138,Pioneer Logistics 138,Netherlands,Healthcare,Mid,SLS019,1,2024-04-19
+C0139,Acme Logistics 139,Netherlands,Automotive,Mid,SLS015,0,2024-02-07
+C0140,Innotech Logistics 140,"Korea, Republic of",Apparel,Mid,SLS011,0,2024-01-05
+C0141,BlueWave Electronics 141,Germany,Retail,Enterprise,SLS013,1,2024-05-17
+C0142,Vertex Chem 142,Netherlands,Retail,SMB,SLS003,1,2024-05-25
+C0143,Omni Logistics 143,United Kingdom,Electronics,Mid,SLS012,1,2024-02-07
+C0144,BlueWave Automotive 144,Vietnam,Industrial,Mid,SLS002,1,2024-01-10
+C0145,Acme Manufacturing 145,Malaysia,Industrial,SMB,SLS001,0,2024-02-18
+C0146,Trinity Manufacturing 146,Malaysia,Automotive,SMB,SLS016,1,2024-02-05
+C0147,Globex Health 147,Malaysia,Apparel,Enterprise,SLS009,1,2024-02-06
+C0148,Helios Manufacturing 148,United States,Healthcare,SMB,SLS004,1,2024-01-13
+C0149,Innotech Retail 149,Vietnam,Healthcare,Mid,SLS001,1,2024-04-09
+C0150,Vertex Health 150,Netherlands,Apparel,Mid,SLS007,1,2024-03-08
+C0151,Globex Health 151,Malaysia,Electronics,SMB,SLS010,1,2024-02-13
+C0152,Trinity Chem 152,Vietnam,Industrial,Mid,SLS019,0,2024-06-01
+C0153,Acme Retail 153,United Kingdom,Apparel,Mid,SLS012,0,2024-01-21
+C0154,Globex Health 154,Germany,Electronics,Mid,SLS014,1,2024-02-14
+C0155,Omni Logistics 155,Netherlands,Retail,Mid,SLS015,1,2024-01-31
+C0156,Innotech Electronics 156,Thailand,Chemicals,SMB,SLS017,1,2024-01-08
+C0157,Vertex Health 157,United Kingdom,Industrial,SMB,SLS016,0,2024-01-05
+C0158,Omni Electronics 158,United States,Retail,Enterprise,SLS011,0,2024-02-21
+C0159,BlueWave Chem 159,Vietnam,Retail,SMB,SLS015,1,2024-01-10
+C0160,BlueWave Chem 160,Belgium,Healthcare,SMB,SLS020,1,2024-02-18
+C0161,Nexon Retail 161,Singapore,Apparel,Mid,SLS011,0,2024-01-31
+C0162,Innotech Electronics 162,Malaysia,Retail,Mid,SLS009,1,2024-03-01
+C0163,Helios Retail 163,United States,Chemicals,Enterprise,SLS009,0,2024-01-18
+C0164,Pioneer Logistics 164,United Kingdom,Automotive,Mid,SLS003,0,2024-01-05
+C0165,BlueWave Automotive 165,Netherlands,Apparel,SMB,SLS018,1,2024-01-27
+C0166,BlueWave Automotive 166,Belgium,Chemicals,SMB,SLS016,0,2024-01-18
+C0167,Omni Chem 167,Singapore,Electronics,SMB,SLS010,1,2024-01-15
+C0168,BlueWave Electronics 168,Malaysia,Retail,SMB,SLS019,1,2024-01-19
+C0169,Helios Electronics 169,United Kingdom,Healthcare,Enterprise,SLS012,0,2024-02-05
+C0170,Nexon Automotive 170,United Kingdom,Retail,Mid,SLS012,1,2024-01-23
+C0171,Omni Retail 171,"Korea, Republic of",Retail,Mid,SLS008,1,2024-04-05
+C0172,Globex Automotive 172,Malaysia,Retail,SMB,SLS004,1,2024-01-05
+C0173,Pioneer Chem 173,Thailand,Automotive,SMB,SLS007,0,2024-01-11
+C0174,Omni Retail 174,United States,Industrial,Mid,SLS017,1,2024-03-25
+C0175,Trinity Retail 175,Vietnam,Industrial,SMB,SLS007,0,2024-02-21
+C0176,Vertex Manufacturing 176,Germany,Automotive,Mid,SLS010,0,2024-03-14
+C0177,Acme Automotive 177,United Kingdom,Automotive,Mid,SLS009,1,2024-01-27
+C0178,Acme Logistics 178,United Kingdom,Retail,SMB,SLS005,0,2024-03-27
+C0179,Omni Logistics 179,Singapore,Healthcare,SMB,SLS010,0,2024-02-15
+C0180,Omni Electronics 180,Belgium,Retail,Enterprise,SLS006,0,2024-06-03
+C0181,Acme Retail 181,Belgium,Electronics,SMB,SLS003,0,2024-02-28
+C0182,Nexon Electronics 182,Vietnam,Healthcare,Mid,SLS002,1,2024-03-19
+C0183,Innotech Manufacturing 183,United States,Retail,Enterprise,SLS003,1,2024-01-14
+C0184,BlueWave Logistics 184,United Kingdom,Industrial,Enterprise,SLS014,0,2024-01-12
+C0185,Trinity Health 185,United States,Automotive,SMB,SLS017,1,2024-01-25
+C0186,Nexon Electronics 186,Belgium,Retail,SMB,SLS019,1,2024-03-16
+C0187,Nexon Retail 187,United States,Healthcare,SMB,SLS002,0,2024-01-26
+C0188,Trinity Automotive 188,Vietnam,Industrial,SMB,SLS007,1,2024-01-12
+C0189,BlueWave Retail 189,Vietnam,Automotive,Enterprise,SLS008,1,2024-01-19
+C0190,Innotech Health 190,Vietnam,Automotive,Enterprise,SLS001,1,2024-01-21
+C0191,Nexon Electronics 191,United States,Apparel,SMB,SLS010,0,2024-02-03
+C0192,Acme Manufacturing 192,"Korea, Republic of",Chemicals,Mid,SLS010,0,2024-03-02
+C0193,Omni Logistics 193,Malaysia,Retail,Mid,SLS019,0,2024-02-23
+C0194,BlueWave Electronics 194,Vietnam,Healthcare,SMB,SLS008,1,2024-01-21
+C0195,Innotech Retail 195,Thailand,Electronics,Mid,SLS002,0,2024-01-11
+C0196,Innotech Chem 196,"Korea, Republic of",Healthcare,Enterprise,SLS019,1,2024-01-18
+C0197,Vertex Electronics 197,Vietnam,Apparel,SMB,SLS010,0,2024-02-24
+C0198,Nexon Retail 198,United Kingdom,Healthcare,SMB,SLS016,0,2024-03-19
+C0199,Omni Logistics 199,United States,Electronics,Enterprise,SLS014,1,2024-04-01
+C0200,Helios Health 200,"Korea, Republic of",Electronics,Mid,SLS003,0,2024-01-26
+C0201,BlueWave Automotive 201,United States,Healthcare,SMB,SLS001,0,2024-01-05
+C0202,Vertex Health 202,Singapore,Industrial,Mid,SLS006,0,2024-02-13
+C0203,Omni Health 203,Belgium,Retail,SMB,SLS006,0,2024-04-05
+C0204,Trinity Electronics 204,Belgium,Electronics,SMB,SLS016,1,2024-02-09
+C0205,Helios Electronics 205,Germany,Retail,Enterprise,SLS004,1,2024-01-15
+C0206,Innotech Retail 206,Netherlands,Chemicals,SMB,SLS016,0,2024-03-07
+C0207,Vertex Automotive 207,Netherlands,Industrial,Enterprise,SLS018,0,2024-02-22
+C0208,Acme Electronics 208,Vietnam,Retail,Mid,SLS009,1,2024-01-08
+C0209,Helios Logistics 209,Netherlands,Industrial,SMB,SLS017,1,2024-02-24
+C0210,Acme Automotive 210,United Kingdom,Apparel,Mid,SLS014,0,2024-02-24
+C0211,Acme Manufacturing 211,United Kingdom,Retail,Mid,SLS020,0,2024-01-12
+C0212,Omni Automotive 212,Belgium,Industrial,SMB,SLS002,1,2024-01-29
+C0213,BlueWave Retail 213,United Kingdom,Automotive,SMB,SLS010,1,2024-01-13
+C0214,Omni Automotive 214,Belgium,Electronics,SMB,SLS001,0,2024-01-26
+C0215,Trinity Chem 215,Malaysia,Chemicals,SMB,SLS006,1,2024-01-29
+C0216,Vertex Health 216,Singapore,Healthcare,SMB,SLS014,0,2024-01-28
+C0217,Globex Manufacturing 217,Vietnam,Apparel,Mid,SLS004,1,2024-02-20
+C0218,Innotech Electronics 218,"Korea, Republic of",Healthcare,SMB,SLS009,0,2024-01-11
+C0219,Nexon Chem 219,Belgium,Apparel,SMB,SLS008,0,2024-02-13
+C0220,Omni Health 220,Thailand,Apparel,Mid,SLS007,1,2024-02-13
+C0221,Trinity Health 221,Thailand,Industrial,SMB,SLS003,0,2024-02-18
+C0222,Vertex Chem 222,Netherlands,Retail,SMB,SLS017,1,2024-01-13
+C0223,Vertex Chem 223,Singapore,Retail,Enterprise,SLS010,0,2024-02-15
+C0224,Trinity Health 224,Belgium,Industrial,Enterprise,SLS005,0,2024-02-13
+C0225,Omni Health 225,Belgium,Retail,SMB,SLS011,1,2024-05-26
+C0226,Pioneer Chem 226,United Kingdom,Apparel,Mid,SLS015,0,2024-03-21
+C0227,Helios Chem 227,Malaysia,Chemicals,SMB,SLS008,0,2024-01-27
+C0228,Trinity Electronics 228,Malaysia,Industrial,SMB,SLS014,1,2024-01-30
+C0229,Acme Retail 229,Belgium,Chemicals,SMB,SLS013,1,2024-03-30
+C0230,Nexon Automotive 230,Thailand,Apparel,SMB,SLS002,1,2024-01-08
+C0231,Innotech Health 231,United States,Retail,SMB,SLS004,0,2024-01-26
+C0232,Omni Logistics 232,United Kingdom,Apparel,Mid,SLS001,0,2024-02-02
+C0233,Innotech Electronics 233,Thailand,Electronics,Enterprise,SLS016,1,2024-02-14
+C0234,Vertex Retail 234,United States,Chemicals,SMB,SLS013,0,2024-02-25
+C0235,Globex Chem 235,Germany,Industrial,SMB,SLS018,0,2024-01-23
+C0236,Nexon Retail 236,Belgium,Industrial,SMB,SLS018,0,2024-01-18
+C0237,Acme Health 237,Vietnam,Automotive,SMB,SLS010,0,2024-03-07
+C0238,BlueWave Automotive 238,Vietnam,Apparel,Mid,SLS004,0,2024-03-03
+C0239,Globex Electronics 239,Thailand,Chemicals,SMB,SLS010,0,2024-01-13
+C0240,Acme Logistics 240,Germany,Industrial,Enterprise,SLS002,1,2024-03-16
+C0241,Vertex Retail 241,Germany,Apparel,Mid,SLS005,0,2024-02-13
+C0242,BlueWave Health 242,Netherlands,Healthcare,Mid,SLS006,0,2024-01-18
+C0243,Innotech Manufacturing 243,Vietnam,Healthcare,Mid,SLS013,0,2024-01-24
+C0244,Trinity Automotive 244,Malaysia,Apparel,SMB,SLS019,1,2024-01-13
+C0245,Innotech Manufacturing 245,Belgium,Chemicals,Enterprise,SLS009,0,2024-01-15
+C0246,Omni Retail 246,Singapore,Industrial,Mid,SLS015,0,2024-06-10
+C0247,Vertex Automotive 247,United Kingdom,Automotive,SMB,SLS003,1,2024-01-11
+C0248,Omni Retail 248,United States,Retail,Mid,SLS014,1,2024-02-26
+C0249,Vertex Electronics 249,"Korea, Republic of",Automotive,Mid,SLS013,1,2024-05-07
+C0250,Omni Logistics 250,Malaysia,Apparel,Enterprise,SLS019,0,2024-02-14
+C0251,Helios Health 251,"Korea, Republic of",Chemicals,Mid,SLS010,1,2024-03-16
+C0252,Acme Chem 252,Netherlands,Retail,SMB,SLS001,0,2024-02-01
+C0253,Trinity Chem 253,Singapore,Healthcare,Mid,SLS016,1,2024-01-31
+C0254,Vertex Chem 254,Malaysia,Healthcare,Enterprise,SLS012,0,2024-01-20
+C0255,BlueWave Automotive 255,Malaysia,Healthcare,Enterprise,SLS009,0,2024-03-11
+C0256,Innotech Automotive 256,Vietnam,Chemicals,Mid,SLS002,1,2024-03-11
+C0257,Vertex Chem 257,Belgium,Electronics,Enterprise,SLS019,0,2024-04-09
+C0258,Helios Automotive 258,Thailand,Electronics,SMB,SLS010,1,2024-01-23
+C0259,Helios Automotive 259,Netherlands,Automotive,SMB,SLS007,0,2024-01-07
+C0260,Innotech Chem 260,United Kingdom,Retail,Enterprise,SLS017,1,2024-01-11
+C0261,Pioneer Retail 261,Thailand,Retail,Mid,SLS016,1,2024-01-23
+C0262,Vertex Automotive 262,Germany,Industrial,Enterprise,SLS004,0,2024-01-08
+C0263,Omni Logistics 263,Thailand,Industrial,Enterprise,SLS008,1,2024-01-22
+C0264,Nexon Chem 264,United Kingdom,Retail,SMB,SLS003,1,2024-02-19
+C0265,Nexon Logistics 265,"Korea, Republic of",Healthcare,SMB,SLS004,0,2024-03-06
+C0266,Omni Retail 266,"Korea, Republic of",Healthcare,Enterprise,SLS013,0,2024-02-03
+C0267,Helios Logistics 267,Malaysia,Apparel,Enterprise,SLS001,0,2024-03-02
+C0268,Trinity Health 268,Germany,Healthcare,Mid,SLS008,0,2024-01-16
+C0269,Globex Automotive 269,Belgium,Chemicals,Enterprise,SLS010,1,2024-01-14
+C0270,Nexon Logistics 270,Thailand,Electronics,Mid,SLS002,1,2024-04-07
+C0271,Vertex Electronics 271,Vietnam,Electronics,Enterprise,SLS008,0,2024-02-01
+C0272,Pioneer Manufacturing 272,Netherlands,Apparel,SMB,SLS012,0,2024-01-05
+C0273,Pioneer Electronics 273,United States,Chemicals,Mid,SLS005,1,2024-01-12
+C0274,Nexon Automotive 274,Vietnam,Industrial,SMB,SLS016,0,2024-02-01
+C0275,Trinity Electronics 275,"Korea, Republic of",Electronics,Mid,SLS012,0,2024-05-15
+C0276,BlueWave Electronics 276,Belgium,Automotive,Mid,SLS012,0,2024-02-01
+C0277,Globex Automotive 277,Germany,Healthcare,Mid,SLS012,0,2024-01-06
+C0278,Acme Electronics 278,"Korea, Republic of",Automotive,Enterprise,SLS004,1,2024-01-15
+C0279,Omni Logistics 279,Malaysia,Chemicals,SMB,SLS020,1,2024-03-20
+C0280,Acme Logistics 280,Germany,Automotive,Mid,SLS005,0,2024-01-29
+C0281,Trinity Manufacturing 281,Vietnam,Industrial,Mid,SLS018,1,2024-01-06
+C0282,BlueWave Health 282,Malaysia,Industrial,SMB,SLS008,1,2024-04-05
+C0283,Helios Chem 283,Thailand,Industrial,SMB,SLS020,0,2024-01-18
+C0284,Acme Retail 284,Thailand,Automotive,SMB,SLS018,1,2024-05-09
+C0285,Vertex Chem 285,Thailand,Electronics,Enterprise,SLS001,1,2024-01-19
+C0286,Innotech Logistics 286,Germany,Industrial,Mid,SLS008,0,2024-02-24
+C0287,Trinity Retail 287,Singapore,Automotive,SMB,SLS009,0,2024-01-13
+C0288,Acme Manufacturing 288,Netherlands,Healthcare,Enterprise,SLS004,0,2024-01-24
+C0289,Globex Electronics 289,Belgium,Industrial,SMB,SLS012,0,2024-02-08
+C0290,Pioneer Health 290,Vietnam,Apparel,Mid,SLS017,1,2024-01-08
+C0291,BlueWave Health 291,Singapore,Chemicals,Mid,SLS017,0,2024-01-09
+C0292,Vertex Electronics 292,Singapore,Electronics,Mid,SLS016,1,2024-02-16
+C0293,Nexon Electronics 293,Vietnam,Apparel,Mid,SLS015,1,2024-01-29
+C0294,Globex Logistics 294,Germany,Healthcare,SMB,SLS005,1,2024-07-19
+C0295,Globex Manufacturing 295,"Korea, Republic of",Healthcare,SMB,SLS019,1,2024-06-20
+C0296,Pioneer Automotive 296,Germany,Apparel,SMB,SLS020,0,2024-01-06
+C0297,Pioneer Retail 297,Belgium,Healthcare,SMB,SLS020,1,2024-02-01
+C0298,Nexon Logistics 298,Vietnam,Industrial,Enterprise,SLS018,1,2024-02-05
+C0299,BlueWave Electronics 299,Belgium,Automotive,Mid,SLS014,1,2024-04-26
+C0300,Helios Chem 300,Belgium,Apparel,SMB,SLS014,1,2024-01-13
+C0301,Globex Retail 301,Netherlands,Retail,SMB,SLS009,1,2024-02-27
+C0302,Helios Manufacturing 302,Belgium,Electronics,SMB,SLS003,1,2024-02-05
+C0303,Globex Logistics 303,Netherlands,Electronics,SMB,SLS012,1,2024-01-07
+C0304,Innotech Health 304,Singapore,Healthcare,SMB,SLS018,1,2024-05-14
+C0305,Pioneer Retail 305,Vietnam,Apparel,Mid,SLS012,0,2024-01-21
+C0306,Nexon Chem 306,Singapore,Retail,SMB,SLS020,0,2024-04-20
+C0307,Vertex Retail 307,Vietnam,Healthcare,Mid,SLS017,1,2024-02-10
+C0308,BlueWave Manufacturing 308,Belgium,Automotive,Enterprise,SLS004,0,2024-06-21
+C0309,Helios Chem 309,United Kingdom,Retail,SMB,SLS004,1,2024-02-01
+C0310,Vertex Health 310,Malaysia,Industrial,Enterprise,SLS014,0,2024-01-07
+C0311,Pioneer Chem 311,United States,Healthcare,SMB,SLS018,1,2024-02-10
+C0312,Acme Health 312,"Korea, Republic of",Electronics,SMB,SLS006,1,2024-01-21
+C0313,Vertex Automotive 313,"Korea, Republic of",Retail,Mid,SLS012,1,2024-02-25
+C0314,Acme Manufacturing 314,Thailand,Healthcare,Mid,SLS013,0,2024-01-05
+C0315,Globex Manufacturing 315,Singapore,Electronics,SMB,SLS017,1,2024-01-24
+C0316,BlueWave Electronics 316,Netherlands,Apparel,Mid,SLS011,0,2024-01-17
+C0317,Innotech Retail 317,"Korea, Republic of",Chemicals,Mid,SLS011,1,2024-05-13
+C0318,Trinity Health 318,Vietnam,Electronics,SMB,SLS005,1,2024-03-23
+C0319,Innotech Chem 319,United States,Electronics,Mid,SLS003,1,2024-02-14
+C0320,Vertex Electronics 320,Netherlands,Apparel,SMB,SLS020,1,2024-01-23
